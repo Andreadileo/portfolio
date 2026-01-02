@@ -1,0 +1,36 @@
+/* ===== HERO PROGETTO ===== */
+
+.hero.project {
+  min-height: 50vh;
+  position: relative;
+}
+
+.hero.project::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--hero-img) center / cover no-repeat;
+  z-index: 0;
+}
+
+.hero.project::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10,10,10,0.9),
+    rgba(10,10,10,0.6)
+  );
+  z-index: 1;
+}
+
+.hero-title {
+  white-space: nowrap;
+}
+
+.hero.project .nav,
+.hero.project .hero-content {
+  position: relative;
+  z-index: 2;
+}
