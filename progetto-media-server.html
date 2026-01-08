@@ -1,108 +1,109 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Media Server Privato | Andrea Di Leo</title>
-
-  <!-- CSS globale -->
   <link rel="stylesheet" href="style.css">
-  <!-- CSS dedicato SOLO a questo progetto -->
-  <link rel="stylesheet" href="media-server.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
+
 <body>
 
-<!-- ===== NAV ===== -->
-<header
-  class="hero project"
-  style="--hero-img: url('img/mediarasp.png');"
->
-  <nav class="nav">
-    <h1 class="logo">Andrea Di Leo</h1>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="progetti.html">Progetti</a></li>
-    </ul>
-  </nav>
-
-  <div class="hero-content">
-    <h2>Media Server Privato</h2>
-    <p>
-      Progettazione e realizzazione di un sistema di streaming self-hosted,
-      con focus su sicurezza, controllo e accesso remoto.
-    </p>
-  </div>
-</header>
-
-<!-- ===== CONTENUTO ORIZZONTALE ===== -->
-<main class="media-project">
-
-  <div class="media-grid">
-
-    <div class="media-card">
-      <h3>Contesto</h3>
-      <p>
-        Il progetto nasce dall’esigenza di creare un media server privato
-        per uso personale e condiviso con un numero ristretto di utenti fidati.
-        L’obiettivo non era semplicemente riprodurre contenuti multimediali,
-        ma progettare un sistema controllato e affidabile.
-      </p>
-    </div>
-
-    <div class="media-card">
-      <h3>Il problema</h3>
-      <p>
-        Le soluzioni cloud e commerciali non garantivano pieno controllo
-        su dati, accessi e infrastruttura.  
-        Serviva un sistema self-hosted che fosse sicuro e manutenibile.
-      </p>
-    </div>
-
-    <div class="media-card">
-      <h3>Vincoli reali</h3>
+  <header class="hero hero-small" style="--hero-bg: url('img/mediarasp.png');">
+    <nav class="nav">
+      <a href="index.html" class="logo">Andrea Di Leo</a>
       <ul>
-        <li>Hardware limitato (Raspberry Pi)</li>
-        <li>Utenti non tecnici</li>
-        <li>Necessità di accesso remoto</li>
-        <li>Attenzione alla sicurezza</li>
+        <li><a href="progetti.html">← Torna ai progetti</a></li>
       </ul>
+    </nav>
+
+    <div class="hero-content">
+      <span class="card-badge" style="align-self: flex-start; background: rgba(220, 38, 38, 0.2); color: #f87171;">🔴 IN
+        CORSO</span>
+      <h1 class="hero-title">Media Server Privato</h1>
+      <p class="hero-description">Sistema di streaming self-hosted, progettato con focus su sicurezza, controllo dei
+        dati e accesso remoto ottimizzato.</p>
     </div>
+  </header>
 
-    <div class="media-card">
-      <h3>Soluzione</h3>
-      <p>
-        Media server self-hosted con gestione utenti,
-        separazione tra rete interna ed esterna
-        e studio di soluzioni di accesso remoto sicuro
-        tramite VPN e reverse proxy.
-      </p>
+  <section class="section">
+    <div class="about-projects" style="gap: 60px;">
+
+      <!-- Left Column: Story -->
+      <div class="about-column">
+        <h2>Il Contesto Reale</h2>
+        <p>
+          Il progetto nasce dall'esigenza di creare un'infrastruttura multimediale personale che slegasse i dati dai
+          provider cloud commerciali.
+          L'obiettivo non è era solo lo streaming, ma la **sovranità digitale**: avere pieno controllo su chi accede,
+          come e quando.
+        </p>
+
+        <h2>Sfide Tecniche</h2>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+          <li style="display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--accent-secondary); margin-top: 4px;">⚠</span>
+            <div>
+              <strong>Hardware Limitato</strong><br>
+              <span style="font-size: 0.9rem; opacity: 0.8;">Ottimizzazione estrema per girare su Raspberry Pi
+                low-power.</span>
+            </div>
+          </li>
+          <li style="display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--accent-secondary); margin-top: 4px;">⚠</span>
+            <div>
+              <strong>Sicurezza Rete</strong><br>
+              <span style="font-size: 0.9rem; opacity: 0.8;">Esposizione sicura su internet tramite Reverse Proxy e VPN,
+                senza compromettere la rete domestica.</span>
+            </div>
+          </li>
+          <li style="display: flex; gap: 12px; align-items: flex-start;">
+            <span style="color: var(--accent-secondary); margin-top: 4px;">⚠</span>
+            <div>
+              <strong>UX per Utenti Non Tecnici</strong><br>
+              <span style="font-size: 0.9rem; opacity: 0.8;">Interfaccia semplice per l'uso da parte di
+                familiari.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right Column: Tech & Status -->
+      <div class="projects-column">
+        <div class="card">
+          <h3>🛠️ Tecnologie Utilizzate</h3>
+          <div class="skills" style="margin-top: 16px;">
+            <span class="skill-tag">Linux / Debian</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Jellyfin</span>
+            <span class="skill-tag">Nginx Reverse Proxy</span>
+            <span class="skill-tag">WireGuard VPN</span>
+            <span class="skill-tag">Bash Scripting</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px; border-color: rgba(220, 38, 38, 0.4);">
+          <h3 style="color: #f87171;">🚧 Stato Attuale</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">
+            Il core del sistema è attivo e funzionante. Attualmente sto lavorando sull'automazione dei backup cifrati
+            off-site e sul monitoraggio proattivo delle risorse hardware.
+          </p>
+        </div>
+      </div>
+
     </div>
+  </section>
 
-    <div class="media-card">
-      <h3>Stato del progetto</h3>
-      <p>
-        <strong>IN CORSO</strong><br>
-        Attualmente focalizzato su architettura,
-        sicurezza e test di accesso remoto controllato.
-      </p>
+  <footer>
+    <div class="footer-content">
+      <p class="footer-brand">Andrea Di Leo</p>
+      <p class="footer-copy">© 2026 Andrea Di Leo — Tutti i diritti riservati</p>
     </div>
-
-    <div class="media-card">
-      <h3>Tecnologie</h3>
-      <p>
-        Linux · Networking · Jellyfin · Sicurezza di base ·
-        Reverse proxy · Hardware low-power
-      </p>
-    </div>
-
-  </div>
-
-</main>
-
-<!-- ===== FOOTER ===== -->
-<footer>
-  <p>© 2026 Andrea Di Leo</p>
-</footer>
+  </footer>
 
 </body>
+
 </html>

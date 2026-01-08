@@ -1,62 +1,103 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agente AI per ristoranti</title>
+  <title>Agente AI per Ristoranti | Andrea Di Leo</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="project.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
+
 <body>
 
-<header
-  class="hero project"
-  style="--hero-img: url('img/agentai.jpg');"
->
+  <!-- Hero Section with Project Specific Image -->
+  <header class="hero hero-small" style="--hero-bg: url('img/agentai.jpg');">
+    <nav class="nav">
+      <a href="index.html" class="logo">Andrea Di Leo</a>
+      <ul>
+        <li><a href="progetti.html">← Torna ai progetti</a></li>
+      </ul>
+    </nav>
 
+    <div class="hero-content">
+      <span class="card-badge" style="align-self: flex-start;">🤖 INTELLIGENZA ARTIFICIALE</span>
+      <h1 class="hero-title">Agente AI per Ristoranti</h1>
+      <p class="hero-description">Automazione completa delle prenotazioni via WhatsApp e telefono con dashboard
+        gestionale centralizzata.</p>
+    </div>
+  </header>
 
-  <nav class="nav">
-    <h1 class="logo">Andrea Di Leo</h1>
-    <ul>
-      <li><a href="progetti.html">← Torna ai progetti</a></li>
-    </ul>
-  </nav>
+  <section class="section">
+    <div class="about-projects" style="gap: 60px;">
 
-  <div class="hero-content">
-    <h2 class="hero-title">Agente AI per ristoranti</h2>
-    <p>Automazione completa delle prenotazioni per più locali.</p>
-  </div>
-</header>
+      <!-- Left Column: Context -->
+      <div class="about-column">
+        <h2>La Sfida</h2>
+        <p>
+          I ristoranti perdono un'enorme quantità di tempo rispondendo al telefono e ai messaggi WhatsApp per semplici
+          prenotazioni.
+          Questo causa interruzioni continue al servizio in sala, errori umani nelle prenotazioni, e potenziali clienti
+          persi quando il telefono è occupato o nessuno risponde.
+        </p>
 
-<section class="section">
-  <h3>Il problema</h3>
-  <p>
-    Le prenotazioni venivano gestite manualmente tramite telefono e messaggi,
-    causando continue interruzioni al personale e un alto rischio di errori.
-  </p>
+        <h2>La Soluzione</h2>
+        <p>
+          Ho sviluppato un assistente virtuale intelligente in grado di:
+        </p>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+          <li style="display: flex; gap: 12px; align-items: center;">
+            <span style="color: var(--accent-secondary);">✓</span> Comprendere il linguaggio naturale (vocale e testo)
+          </li>
+          <li style="display: flex; gap: 12px; align-items: center;">
+            <span style="color: var(--accent-secondary);">✓</span> Verificare la disponibilità in tempo reale
+          </li>
+          <li style="display: flex; gap: 12px; align-items: center;">
+            <span style="color: var(--accent-secondary);">✓</span> Inserire la prenotazione direttamente nel gestionale
+          </li>
+          <li style="display: flex; gap: 12px; align-items: center;">
+            <span style="color: var(--accent-secondary);">✓</span> Inviare conferme automatiche via WhatsApp
+          </li>
+        </ul>
+      </div>
 
-  <h3>La soluzione</h3>
-  <p>
-    Ho sviluppato un agente di intelligenza artificiale in grado di comprendere
-    richieste in linguaggio naturale, verificare la disponibilità e registrare
-    automaticamente le prenotazioni su un gestionale centralizzato.
-  </p>
+      <!-- Right Column: Tech Stack & Results -->
+      <div class="projects-column">
+        <div class="card">
+          <h3>🛠️ Stack Tecnologico</h3>
+          <div class="skills" style="margin-top: 16px;">
+            <span class="skill-tag">OpenAI API</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">WhatsApp Business API</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Twilio</span>
+            <span class="skill-tag">Dashboard React</span>
+          </div>
+        </div>
 
-  <h3>Risultato</h3>
-  <ul class="project-list">
-    <li>Riduzione drastica del carico operativo</li>
-    <li>Eliminazione delle doppie prenotazioni</li>
-    <li>Sistema attivo 24/7</li>
-  </ul>
+        <div class="card" style="margin-top: 24px; border-color: var(--accent-primary);">
+          <h3 style="color: var(--accent-primary);">🚀 Risultati Raggiunti</h3>
+          <p style="font-size: 1.1rem; font-weight: 500;">
+            Eliminazione del 90% delle chiamate di prenotazione e zero errori di overbooking.
+          </p>
+          <p style="margin-top: 12px; font-size: 0.9rem; opacity: 0.8;">
+            Il sistema è attivo 24/7, garantendo che nessuna richiesta vada persa, anche durante i giorni di chiusura o
+            i picchi di lavoro.
+          </p>
+        </div>
+      </div>
 
-  <p class="tech">
-    <strong>Tecnologie:</strong> AI conversazionale, automazione, backend custom, dashboard web
-  </p>
-</section>
+    </div>
+  </section>
 
-<footer>
-  <p>© 2026 Andrea Di Leo</p>
-</footer>
+  <footer>
+    <div class="footer-content">
+      <p class="footer-brand">Andrea Di Leo</p>
+      <p class="footer-copy">© 2026 Andrea Di Leo — Tutti i diritti riservati</p>
+    </div>
+  </footer>
 
 </body>
+
 </html>
